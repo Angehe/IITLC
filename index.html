@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="IITLC — Institut International de Théologie et de Leadership Chrétien" />
+  <title>IITLC — Connaître. Comprendre. Conduire.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./src/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="IITLC accueil">
+      <span class="brand-mark">✦</span>
+      <span>
+        <strong>IITLC</strong>
+        <small>Institut International de Théologie et de Leadership Chrétien</small>
+      </span>
+    </a>
+    <nav class="nav">
+      <a href="#vision">Vision</a>
+      <a href="#programme">Programme</a>
+      <a href="#modele">Pédagogie</a>
+      <button id="openLogin" class="btn btn-outline">Espace étudiant</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">Formation théologique en ligne</span>
+        <h1>Connaître. Comprendre. <span>Conduire.</span></h1>
+        <p>
+          Une formation théologique structurée pour équiper les pasteurs et responsables chrétiens
+          afin de conduire le peuple de Dieu avec connaissance, discernement et responsabilité.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#programme">Découvrir le parcours</a>
+          <button id="heroLogin" class="btn btn-light">Se connecter</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>L2 → L3</strong><span>Parcours progressif</span></div>
+          <div><strong>80%</strong><span>Apprentissage guidé par IA</span></div>
+          <div><strong>20%</strong><span>Experts & conférences</span></div>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="Présentation IITLC">
+        <div class="book-symbol">✝</div>
+        <h2>IITLC</h2>
+        <p>Foi • connaissance • leadership</p>
+        <div class="gold-line"></div>
+        <small>Afrique • International • En ligne</small>
+      </div>
+    </section>
+
+    <section id="vision" class="section">
+      <div class="section-heading">
+        <span class="eyebrow">Notre vision</span>
+        <h2>Former ceux qui conduisent le peuple de Dieu</h2>
+      </div>
+      <div class="cards three">
+        <article class="card"><h3>Fidélité biblique</h3><p>L’étude sérieuse des Écritures reste le fondement de chaque matière.</p></article>
+        <article class="card"><h3>Excellence académique</h3><p>Les contenus sont structurés, sourcés et destinés à être validés par des enseignants qualifiés.</p></article>
+        <article class="card"><h3>Accessibilité</h3><p>Les étudiants progressent en ligne à leur rythme sans devoir interrompre leur ministère.</p></article>
+      </div>
+    </section>
+
+    <section id="programme" class="section section-alt">
+      <div class="section-heading">
+        <span class="eyebrow">Parcours académique</span>
+        <h2>Licence 2 et Licence 3</h2>
+        <p class="section-copy">La L3 se termine par un mémoire ou projet pastoral et une soutenance devant jury.</p>
+      </div>
+      <div class="program-grid">
+        <article class="program-card">
+          <span class="level">L2</span>
+          <h3>Fondements bibliques, théologiques et pastoraux</h3>
+          <ul>
+            <li>Ancien & Nouveau Testament</li>
+            <li>Herméneutique et exégèse</li>
+            <li>Christologie, Pneumatologie, Sotériologie</li>
+            <li>Leadership, éthique, homilétique</li>
+            <li>Ministère pastoral & missiologie</li>
+          </ul>
+        </article>
+        <article class="program-card featured">
+          <span class="level">L3</span>
+          <h3>Approfondissement, recherche et soutenance</h3>
+          <ul>
+            <li>Exégèse avancée</li>
+            <li>Grec & Hébreu bibliques</li>
+            <li>Eschatologie & théologie systématique</li>
+            <li>Apologétique & théologie contextuelle africaine</li>
+            <li>Méthodologie, mémoire et soutenance finale</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="modele" class="section">
+      <div class="section-heading">
+        <span class="eyebrow">Modèle pédagogique hybride</span>
+        <h2>L’IA accompagne. Les experts valident.</h2>
+      </div>
+      <div class="model-grid">
+        <article class="model-block ai">
+          <span class="percent">80%</span>
+          <h3>Tuteur IA IITLC</h3>
+          <p>Explication des leçons, révision, quiz, études bibliques guidées et accompagnement au quotidien.</p>
+        </article>
+        <article class="model-block human">
+          <span class="percent">20%</span>
+          <h3>Experts humains</h3>
+          <p>Conférences enregistrées, validation académique, supervision de mémoire, jury et soutenance.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="dashboard" class="section dashboard hidden">
+      <div class="dashboard-head">
+        <div>
+          <span class="eyebrow">Espace étudiant</span>
+          <h2 id="welcomeTitle">Bienvenue</h2>
+        </div>
+        <button id="logoutBtn" class="btn btn-outline">Déconnexion</button>
+      </div>
+      <div class="dashboard-grid">
+        <article class="card"><small>Parcours</small><h3>Théologie L2–L3</h3><p id="enrollmentState">Chargement de votre inscription…</p></article>
+        <article class="card"><small>Progression</small><h3 id="progressValue">0%</h3><p>Votre progression apparaîtra ici.</p></article>
+        <article class="card"><small>Prochaine étape</small><h3>Commencer un cours</h3><p>Les matières seront ajoutées progressivement.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="loginDialog" class="login-dialog">
+    <form id="loginForm" class="login-card">
+      <button type="button" id="closeLogin" class="close" aria-label="Fermer">×</button>
+      <span class="eyebrow">Espace sécurisé</span>
+      <h2>Connexion étudiant</h2>
+      <label>Email<input id="email" type="email" autocomplete="email" required /></label>
+      <label>Mot de passe<input id="password" type="password" autocomplete="current-password" required minlength="6" /></label>
+      <p id="loginMessage" class="message" aria-live="polite"></p>
+      <button class="btn btn-primary full" type="submit">Se connecter</button>
+      <p class="login-note">Les comptes étudiants seront créés et validés par l’administration IITLC.</p>
+    </form>
+  </dialog>
+
+  <footer>
+    <strong>IITLC</strong>
+    <span>Connaître. Comprendre. Conduire.</span>
+  </footer>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
