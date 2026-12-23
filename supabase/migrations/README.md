@@ -10,6 +10,7 @@ Les fichiers `.sql` se lisent dans l'ordre de leur nom.
 | `20261222110000_memoire.sql` | Ce qu'un étudiant peut faire sur son mémoire |
 | `20261222120000_notes_ia.sql` | Un étudiant ne peut pas s'attribuer une note |
 | `20261222130000_droits_admin.sql` | Droits de l'administrateur |
+| `20261223100000_matieres_l2_l3.sql` | Les 33 matières L2 et L3, non publiées |
 
 **Tous ces fichiers sont déjà appliqués dans Supabase.** Ne pas relancer la structure initiale.
 
